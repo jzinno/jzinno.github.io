@@ -7,7 +7,7 @@ interface Publication {
   journal: string;
   authors: string[];
   doi: string;
-  featureImage: string;
+  featureImage?: string;
   abstract: string;
 }
 
@@ -43,17 +43,19 @@ const PublicationCard: React.FC<PublicationCardProps> = ({ publication }) => {
         </div>
         <div className="p-2 overflow-y-auto">
           <div className="flex flex-col md:flex-row md:items-center">
-            <div className="md:w-1/3 md:mr-4 mb-2">
-              <img
-                loading="lazy"
-                decoding="async"
-                src={publication.featureImage}
-                alt={publication.title}
-                className="w-full h-full object-cover"
-                width={300}
-                height={300}
-              />
-            </div>
+            {publication.featureImage && (
+              <div className="md:w-1/3 md:mr-4 mb-2">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src={publication.featureImage}
+                  alt={publication.title}
+                  className="w-full h-full object-cover"
+                  width={300}
+                  height={300}
+                />
+              </div>
+            )}
             <div className="flex-1">
               <h2 className="text-md text-foreground font-bold mb-2 pr-6">
                 {publication.title}
@@ -97,17 +99,19 @@ const PublicationCard: React.FC<PublicationCardProps> = ({ publication }) => {
               style={{ maxHeight: "75vh", overflowY: "auto" }}
             >
               <div className="flex flex-col xl:flex-row xl:items-start gap-4">
-                <div className="w-full xl:w-1/3 flex-shrink-0">
-                  <img
-                    loading="lazy"
-                    decoding="async"
-                    src={publication.featureImage}
-                    alt={publication.title}
-                    className="w-full h-auto max-h-72 sm:max-h-80 md:max-h-96 xl:max-h-[70vh] object-contain rounded-md"
-                    width={600}
-                    height={600}
-                  />
-                </div>
+                {publication.featureImage && (
+                  <div className="w-full xl:w-1/3 flex-shrink-0">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      src={publication.featureImage}
+                      alt={publication.title}
+                      className="w-full h-auto max-h-72 sm:max-h-80 md:max-h-96 xl:max-h-[70vh] object-contain rounded-md"
+                      width={600}
+                      height={600}
+                    />
+                  </div>
+                )}
                 <div className="flex-1">
                   <div className="flex justify-end">
                     <button
