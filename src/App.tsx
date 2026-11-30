@@ -70,7 +70,7 @@ const publications = [
       "Hao Zhu",
       "Dan A. Landau",
     ],
-    // TODO: Add feature figure image to public/ and set featureImage
+    featureImage: "/cfdna_cm.png",
     journal: "bioRxiv",
     doi: "doi.org/10.64898/2026.11.20.767624",
     abstract:
