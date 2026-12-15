@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import ThemeToggle from "./ThemeToggle";
 import { FiMenu, FiX, FiMail } from "react-icons/fi";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import {
@@ -68,7 +67,7 @@ const Sidebar: React.FC = () => {
       <div
         id="sidebar-navigation"
         inert={!isOpen}
-        className={`fixed top-0 left-0 max-w-full h-full overflow-y-auto bg-card/10 dark:bg-sidebar/40 backdrop-blur-md shadow-2xl transition-all duration-300 transform z-40  ${
+        className={`fixed top-0 left-0 max-w-full h-full overflow-y-auto bg-card/10 backdrop-blur-md shadow-2xl transition-all duration-300 transform z-40  ${
           isOpen ? "translate-x-0" : "-translate-x-full"
         }`}
       >
@@ -133,7 +132,6 @@ const Sidebar: React.FC = () => {
             </li>
           ))}
         </ul>
-        <ThemeToggle />
       </div>
     </>
   );
