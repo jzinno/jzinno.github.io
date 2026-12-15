@@ -67,6 +67,30 @@ const publications = [
   },
   {
     title:
+      "Scalable genotype-phenotype mapping of somatic clones in hundreds of thousands of single cells",
+    authors: [
+      "Joe Pelt",
+      "Elliot O. Eton",
+      "Abigail G. Thress",
+      "Josephine D. Kahn",
+      "Anders Rasmussen",
+      "Tamara Prieto",
+      "Hui Yang",
+      "Guillermo Garcia-Manero",
+      "John Zinno",
+      "Catherine Potenski",
+      "Mandeep Singh",
+      "Ivan Raimondi",
+      "Dan A. Landau",
+    ],
+    featureImage: "/gotham.png",
+    journal: "bioRxiv",
+    doi: "doi.org/10.64898/2026.12.11.773354",
+    abstract:
+      "Somatic driver mutations are pervasive in normal human tissues, where the clones they drive predispose to cancer and inflammatory disease. Defining how such a mutation changes the cells that carry it requires reading genotype and phenotype in the same cell, and at scale. Clones are often small and their cells are distributed across many cell states, and so resolving mutation-associated phenotypes demands hundreds of thousands of cells. Here, we present GoTHaM (Genotyping of Targeted Hotspots and Messenger RNA), which couples targeted amplification of genomic loci with whole-transcriptome capture inside semipermeable capsules and barcodes both through iterative in-capsule PCR-based combinatorial indexing. Genotypes are read directly from genomic DNA at multiple loci per cell, independent of target gene expression. Because the genomic amplicons are retained within each capsule, GoTHaM also enables flow sorting of capsules according to genotype, even down to a single nucleotide variant, through rolling circle amplification (RCA) of fluorescently labeled, genotype-specific probes, enabling enrichment of mutant cell populations. In a primary blood sample with an input TET2 variant allele frequency (VAF) of 1.65%, genotype sorting increased the mutant-cell fraction approximately 10-fold relative to the combined unsorted and RCA-negative reference. We applied GoTHaM to 588,934 peripheral blood cells from four individuals with TET2-mutant clonal hematopoiesis, genotyping 86.8% of cells, including three independent TET2-mutant clones in a single individual. Across clones and individuals, TET2-mutant cells were enriched in myeloid and dendritic lineages and depleted from T cells. Within lineages, mutant cells were associated with less mature states: classical over non-classical monocytes, transitional and naive over memory B cells, and CD56bright-like and intermediate-like NK cells over CD56dim-like NK cells, linking TET2 mutations to disruption in effector cell maturation. Within the monocyte lineage, mutant cells also upregulated an IL1B-centered TNFα/NF-κB program, recapitulating the inflammatory signature that matches the pathways linking TET2-mutant clonal hematopoiesis to cardiovascular disease. GoTHaM provides a general framework for mapping somatic genotypes to cellular phenotypes at large scale, opening the way to define how driver mutations in normal tissues shape cell fate and disease risk.",
+  },
+  {
+    title:
       "Genotype-to-phenotype mapping of somatic clonal mosaicism via single-cell co-capture of DNA mutations and mRNA transcripts",
     journal: "Cancer Discovery",
     authors: [
