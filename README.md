@@ -6,9 +6,6 @@
 
 Uses Bun 1.4.2, Vite, React, Tailwind CSS v4, and TanStack Router.
 The portfolio is a single page; the sidebar scrolls to each section.
-The sidebar's theme button follows the system theme until manually changed,
-then remembers the choice across visits. A sun switches to light mode; a moon
-switches to dark mode.
 
 ```bash
 git clone https://github.com/jzinno/jzinno.github.io.git

@@ -1,7 +1,5 @@
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
-
 :root {
   color-scheme: light;
   --background: #f3f4f6;
@@ -14,22 +12,6 @@
   --primary: #2563eb;
   --primary-foreground: #ffffff;
   --ring: #2563eb;
-  --sidebar: #f9fafb;
-}
-
-.dark {
-  color-scheme: dark;
-  --background: #0b1120;
-  --foreground: #e2e8f0;
-  --card: #172033;
-  --card-foreground: #e2e8f0;
-  --muted: #253248;
-  --muted-foreground: #aebbd0;
-  --border: #34445d;
-  --primary: #93c5fd;
-  --primary-foreground: #0b1120;
-  --ring: #93c5fd;
-  --sidebar: #111b2e;
 }
 
 @theme inline {
@@ -43,7 +25,6 @@
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
   --color-ring: var(--ring);
-  --color-sidebar: var(--sidebar);
 }
 
 @layer base {

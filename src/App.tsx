@@ -496,7 +496,7 @@ const Home: React.FC = () => {
                   alt={image.alt}
                   width={250}
                   height={250}
-                  className="object-cover dark:bg-white dark:rounded-md"
+                  className="object-cover"
                 />
               ))}
             </div>
@@ -517,7 +517,7 @@ const Home: React.FC = () => {
                   alt={image.alt}
                   width={250}
                   height={250}
-                  className="object-cover dark:bg-white dark:rounded-md"
+                  className="object-cover"
                 />
               ))}
             </div>
