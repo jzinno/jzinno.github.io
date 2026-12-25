@@ -4,7 +4,7 @@
 
 #### Development
 
-Uses Bun 1.4.2, Vite, React, Tailwind CSS v4, and TanStack Router.
+Uses Bun 1.4.5, Vite, React, Tailwind CSS v4, and TanStack Router.
 The portfolio is a single page; the sidebar scrolls to each section.
 
 ```bash
